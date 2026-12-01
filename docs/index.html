@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>デイリーニュースダイジェスト — 2026年11月29日（Sun）</title>
+  <title>デイリーニュースダイジェスト — 2026年12月01日（Tue）</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -211,7 +211,7 @@
   <div class="nav-center">
     <button class="nav-arrow" id="prevBtn" onclick="goToDate('prev')" title="前日">‹</button>
     <button class="date-btn" onclick="toggleCalendar()" title="カレンダー">
-      📅 2026年11月29日（Sun）
+      📅 2026年12月01日（Tue）
     </button>
     <button class="nav-arrow" id="nextBtn" onclick="goToDate('next')" title="翌日">›</button>
   </div>
@@ -244,59 +244,67 @@
 <div class="page active" id="page-top">
   <div class="trend-card">
     <div class="trend-label">🌍 今日の世界トレンド</div>
-    <div class="trend-text">今日は**国際情勢の緊迫化**と**テクノロジーの進化と課題**が主要テーマです。
+    <div class="trend-text">今日は**地政学的な変動と国際関係の緊張**、そして**国内経済の課題と金融政策の行方**が主要テーマです。
 
-ミャンマー内戦激化、中東でのフーシ派攻撃、台湾地方選など、世界各地で紛争や政治的緊張が高まっています。テクノロジー分野では、OpenAIとAppleの対立に見るAI開発競争が過熱。スターリンクの軍事転用やサイバーセキュリティの脅威も浮上し、技術の利用と倫理が問われる一日です。</div>
+国際情勢では、金正恩氏の北京訪問や中国の対日ビザ免除延長、台湾有事への懸念、そして中東情勢（イスラエル・イラン・レバノン）を巡る複雑な動きが注目されます。経済面では、日銀の利上げ予告にも関わらず動かぬ円相場、食品スーパーの経営悪化、少子化対策としての多額の支援案といった国内の構造的な課題と金融政策の動向が報じられています。</div>
   </div>
   <div class="summary-card">
     <div class="summary-label">📋 本日の関連ニュースサマリー</div>
-    <div class="summary-text">日タイビジネスでは、デジタル・AI分野への投資意欲は継続し、米国との貿易関係が注目される中、タイ政府が2026年までのEU貿易協定締結や2028年までのOECD加盟に向けた貿易・法制度改革を議論している点が本日新たに浮上しました。これは過去数日の米301条関税免除議論から、より広範な「制度的な貿易環境改善」への舵切りを示す変化です。中東情勢緊迫化で高騰していた原油価格が、「戦争プレミアムから需要懸念へ」と転じ急落した点も大きな進展。タイのツタヤが開店初日で世界記録を樹立したことも、国内消費の活況を物語ります。</div>
+    <div class="summary-text">日タイビジネスでは、デジタル分野への投資意欲や、中東情勢を受けたエネルギー安全保障への懸念が継続しています。特に、アジアの原油輸入量が過去最高にもかかわらず燃料供給が逼迫する中、日本のINPEXによるADNOCとの供給契約拡大や、日本とクウェートによる共同原油備蓄400万バレル拡大など、具体的かつ実践的な動きに進展が見られます。EVシフトも継続しており、タイの車両20万台下取り奨励金計画や米フォードのタイでの30億米ドル投資継続表明は大きな進展ですが、同時にEV使用済み電池管理の課題も浮上。今日新たに出てきたトピックとして、中国のビザ免除2028年末までの延長や札幌のNISORAによるタイ市場特化インバウンド支援など、観光分野の本格的な動きが注目されます。</div>
   </div>
 
   <div class="section-head">カテゴリ別トレンド</div>
   <div class="cat-grid">
     
+        <div class="cat-card" onclick="showCategory('エネルギー市場')" style="border-left:4px solid #0369a1">
+          <div class="cat-card-head">
+            <span class="cat-icon">⚡</span>
+            <span class="cat-name">エネルギー市場</span>
+            <span class="cat-count">9件</span>
+          </div>
+          <p class="cat-trend">新規動向は、中東からの出荷回復によるアジアの原油輸入量過去最高記録と、日本・クウェート共同備蓄拡大による安全保障の具体化。継続トレンドは、地政学的リスクを背景とした安定供給への懸念と、国内製油所火災による供給網脆弱性への対応。</p>
+        </div>
+        <div class="cat-card" onclick="showCategory('企業/ビジネス動向')" style="border-left:4px solid #be123c">
+          <div class="cat-card-head">
+            <span class="cat-icon">🏭</span>
+            <span class="cat-name">企業/ビジネス動向</span>
+            <span class="cat-count">5件</span>
+          </div>
+          <p class="cat-trend">新規動向は、ヤンマーとCPグループの大規模協業やBinanceのタイ市場参入模索など、日系企業の現地パートナーシップ深化と新分野進出。継続トレンドは、タイの成長市場としての魅力に基づく多国籍企業による投資拡大と、EV関連技術開発競争の活発化。</p>
+        </div>
         <div class="cat-card" onclick="showCategory('日タイ貿易/マクロ')" style="border-left:4px solid #7c3aed">
           <div class="cat-card-head">
             <span class="cat-icon">🤝</span>
             <span class="cat-name">日タイ貿易/マクロ</span>
             <span class="cat-count">4件</span>
           </div>
-          <p class="cat-trend">新規動向として、タイがEUとの貿易協定締結（2026年目標）とOECD加盟（2028年目標、法制度改革）へ具体的な動きを加速。一方、米国の関税問題に対する外交的働きかけも継続。国際的な経済連携強化と輸出競争力維持への多角的な取り組みがトレンド。</p>
+          <p class="cat-trend">新規動向はタイ政府の車両下取り奨励金計画による内需喚起と、中国ビザ免除延長によるインバウンド市場への追い風。継続トレンドは、タイ政府の経済成長・産業振興重視と、日銀の金融政策における賃金・物価動向を注視する慎重姿勢。</p>
         </div>
-        <div class="cat-card" onclick="showCategory('企業/ビジネス動向')" style="border-left:4px solid #be123c">
+        <div class="cat-card" onclick="showCategory('バイオマス/再生可能エネルギー')" style="border-left:4px solid #2d7a4f">
           <div class="cat-card-head">
-            <span class="cat-icon">🏭</span>
-            <span class="cat-name">企業/ビジネス動向</span>
-            <span class="cat-count">1件</span>
+            <span class="cat-icon">🌿</span>
+            <span class="cat-name">バイオマス/再生可能エネルギー</span>
+            <span class="cat-count">3件</span>
           </div>
-          <p class="cat-trend">新規動向は、タイのツタヤが開店初日に世界記録を樹立したこと。これはタイにおける消費市場の活気や特定の日本ブランドへの関心の高さを象徴する。継続トレンドとしては、製造業から小売・サービス業まで、タイに進出する多様な企業の動向が注目される。</p>
-        </div>
-        <div class="cat-card" onclick="showCategory('エネルギー市場')" style="border-left:4px solid #0369a1">
-          <div class="cat-card-head">
-            <span class="cat-icon">⚡</span>
-            <span class="cat-name">エネルギー市場</span>
-            <span class="cat-count">1件</span>
-          </div>
-          <p class="cat-trend">新規動向は、原油価格が中東紛争による「戦争プレミアム」から世界の需要減退懸念へと急落要因が変化した点。これは、継続的な中東情勢の緊迫化と石油市場の需給バランスへの注目に加え、グローバル経済減速のリスクが顕在化しつつあることを示唆する。</p>
+          <p class="cat-trend">新規動向は、EV使用済み電池の管理制度不備への警鐘という普及に伴う新たな課題と、ENEOSのSAF製造最終投資決定による脱炭素燃料への具体的進展。継続トレンドは、再生可能エネルギー導入推進とCO2排出削減に向けた技術開発・インフラ整備への取り組み。</p>
         </div>
   </div>
 
-  <div class="section-head">全記事一覧（6件）</div>
+  <div class="section-head">全記事一覧（21件）</div>
   <div id="all-articles">
     
-        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="0" onclick="showArticle(0)">
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="0" onclick="showArticle(0)">
           <div class="check-wrap" onclick="event.stopPropagation()">
             <input type="checkbox" id="chk-0" onchange="updateCount()">
             <label class="check-label" for="chk-0">保存する</label>
           </div>
           <div class="article-meta">
-            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
             <span class="art-src">Bangkok Post – Business</span>
             <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">タイのツタヤ、開店初日の売上高で世界記録を樹立</div>
-          <div class="article-summary">タイ初のツタヤ書店が開店初日に180万バーツの売上を記録し、日本の小売業者ツタヤの世界史上、開店初日売上高の新記録を樹立した。</div>
+          <div class="article-title">石油規則の見直しが完了間近</div>
+          <div class="article-summary">タイは石油探査・生産規則の主要な見直しを完了間近で、鉱物燃料局は年末までにアンダマン海で第26回E&P入札ラウンドを開始予定。これはタイのエネルギー政策とエネルギー安全保障に影響を与える重要な動向である。</div>
         </div>
         <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="1" onclick="showArticle(1)">
           <div class="check-wrap" onclick="event.stopPropagation()">
@@ -308,60 +316,255 @@
             <span class="art-src">Google: crude oil Asia</span>
             <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">戦争プレミアムから需要懸念へ：原油価格の急落を招く要因とは？ - The Economic Times</div>
-          <div class="article-summary">戦争プレミアムの低下と需要懸念が重なり、原油価格が急落している。市場は供給過剰感と経済成長の鈍化による需要減退を見込んでいる。</div>
+          <div class="article-title">論評：アジアの海上原油輸入量が過去最高を記録、しかし燃料供給は依然ひっ迫 - ロイター</div>
+          <div class="article-summary">ロイターの論評によると、アジアの海上原油輸入量が過去最高を記録したが、燃料供給は依然としてひっ迫している。これはアジア地域のエネルギー市場の需給バランスを示す重要な指標であり、タイを含む東南アジアのエネルギー価格や安全保障に影響を与える。</div>
         </div>
-        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="2" onclick="showArticle(2)">
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="2" onclick="showArticle(2)">
           <div class="check-wrap" onclick="event.stopPropagation()">
             <input type="checkbox" id="chk-2" onchange="updateCount()">
             <label class="check-label" for="chk-2">保存する</label>
           </div>
           <div class="article-meta">
-            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
-            <span class="art-src">Bangkok Post – Business</span>
-            <span class="art-stars">★★★★☆</span>
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: crude oil Asia</span>
+            <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">タイ政府、2026年までにEUとの貿易協定締結を目指す</div>
-          <div class="article-summary">タイ政府は2026年末までのEUとのFTA交渉締結を目指し、タイ製品の輸出アクセス改善を図る一方、国内市場開放のEU企業への影響を検討している。</div>
+          <div class="article-title">中東からの出荷回復によりアジアの原油輸入が過去最高を記録 - Crude Oil Prices Today | OilPrice.com</div>
+          <div class="article-summary">OilPrice.comによると、中東からの出荷が回復した結果、アジアの原油輸入量が過去最高を記録した。これは国際的なエネルギー市場の動向と原油価格に大きな影響を与え、アジア地域のエネルギー需給に影響する。</div>
         </div>
-        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="3" onclick="showArticle(3)">
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="3" onclick="showArticle(3)">
           <div class="check-wrap" onclick="event.stopPropagation()">
             <input type="checkbox" id="chk-3" onchange="updateCount()">
             <label class="check-label" for="chk-3">保存する</label>
           </div>
           <div class="article-meta">
-            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
-            <span class="art-src">Google: Japan Thailand</span>
-            <span class="art-stars">★★★★☆</span>
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">newsclip: タイ経済・企業</span>
+            <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">タイ、2028年までのOECD加盟に向け貿易・法制度改革を議論 - Nation Thailand</div>
-          <div class="article-summary">タイは2028年までのOECD加盟を目指し、貿易制度と法制度の改革について議論を進めている。</div>
+          <div class="article-title">米フォード、タイでの投資継続を表明　現地部品30億米ドル調達・B20政策を支持</div>
+          <div class="article-summary">米フォード・モーターは、タイでの長期的な投資継続と事業拡大を表明。現地部品を30億米ドル調達し、タイ政府のB20バイオディーゼル政策を支持する。これはタイの製造業へのFDIと、再生可能エネルギー政策に関連する重要な動向である。</div>
         </div>
-        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="4" onclick="showArticle(4)">
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="4" onclick="showArticle(4)">
           <div class="check-wrap" onclick="event.stopPropagation()">
             <input type="checkbox" id="chk-4" onchange="updateCount()">
             <label class="check-label" for="chk-4">保存する</label>
           </div>
           <div class="article-meta">
-            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
-            <span class="art-src">Bangkok Post – Business</span>
-            <span class="art-stars">★★★★☆</span>
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">newsclip: タイ経済・企業</span>
+            <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">タイ、OECD加盟まで残り24ステップ</div>
-          <div class="article-summary">タイのアヌティン首相は、OECD加盟まで残り24ステップと表明し、汚職問題への対処を誓った。問題が政府の能力を超えるとの批判を否定している。</div>
+          <div class="article-title">ヤンマー、タイ財閥CPグループなど３社と基本合意　生産から販売まで一貫網構築へ</div>
+          <div class="article-summary">ヤンマーホールディングスは11月30日、タイのCPグループなど現地3社とフードバリューチェーン構築に向けた基本合意書を締結。タイ国内で生産から販売までの一貫網を構築する。日タイ間の産業協業および企業戦略として重要性が高い。</div>
         </div>
-        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="5" onclick="showArticle(5)">
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="5" onclick="showArticle(5)">
           <div class="check-wrap" onclick="event.stopPropagation()">
             <input type="checkbox" id="chk-5" onchange="updateCount()">
             <label class="check-label" for="chk-5">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: crude oil Asia</span>
+            <span class="art-stars">★★★★★</span>
+          </div>
+          <div class="article-title">エネルギー安全保障のための備蓄：湾岸諸国とアジアの石油貯蔵における補完的取り組み - ORF Middle East</div>
+          <div class="article-summary">ORF Middle Eastの報道によると、湾岸諸国とアジアは石油備蓄を通じてエネルギー安全保障を追求しており、互いに補完的な役割を果たす。これは国際的なエネルギー市場の安定と安全保障に貢献する重要な要素である。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #2d7a4f" data-cat="バイオマス/再生可能エネルギー" data-idx="6" onclick="showArticle(6)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-6" onchange="updateCount()">
+            <label class="check-label" for="chk-6">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#2d7a4f">🌿 バイオマス/再生可能エネルギー</span>
+            <span class="art-src">newsclip: タイ経済・企業</span>
+            <span class="art-stars">★★★★★</span>
+          </div>
+          <div class="article-title">タイ開発研究所、EV使用済み電池の管理制度不備に警鐘</div>
+          <div class="article-summary">タイ開発研究所は、EVおよびESS用バッテリーの循環型経済に関する研究結果と政策提言を公表。タイにおける使用済みバッテリーの管理制度の不備に警鐘を鳴らし、再生可能エネルギー普及とサプライチェーン構築の課題を指摘した。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="7" onclick="showArticle(7)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-7" onchange="updateCount()">
+            <label class="check-label" for="chk-7">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">日刊工業新聞</span>
+            <span class="art-stars">★★★★★</span>
+          </div>
+          <div class="article-title">デンカ、タイに新工場　アセチレンブラック60％増</div>
+          <div class="article-summary">デンカがタイに新工場を建設し、アセチレンブラックの生産能力を60%増強する。これは日本企業のタイへの製造業投資と、タイにおける産業設備の拡大を示す重要な企業動向である。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="8" onclick="showArticle(8)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-8" onchange="updateCount()">
+            <label class="check-label" for="chk-8">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Bangkok Post – Business</span>
+            <span class="art-stars">★★★★★</span>
+          </div>
+          <div class="article-title">Bangchak、火災を受けてバンコク精製所を1月8日まで閉鎖</div>
+          <div class="article-summary">タイのBangchak Corpは、バンコクのプラカノン石油精製所が火災に見舞われ、政府命令により1月8日まで閉鎖されると発表した。これはタイ国内の燃料供給に影響を与え、エネルギー市場およびタイの産業活動に影響を及ぼす。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="9" onclick="showArticle(9)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-9" onchange="updateCount()">
+            <label class="check-label" for="chk-9">保存する</label>
           </div>
           <div class="article-meta">
             <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
             <span class="art-src">Bangkok Post – Business</span>
             <span class="art-stars">★★★★☆</span>
           </div>
-          <div class="article-title">首相のメモがトランプ氏の関税免除決定に影響を与えた可能性</div>
-          <div class="article-summary">タイのアヌティン首相は、トランプ米大統領に対し、ジャスミン米やトウモロコシなど主要農産物輸出に対する追加関税免除を求める手書きのメモを直接渡したと発表した。</div>
+          <div class="article-title">タイ、車両20万台の下取りに奨励金計画</div>
+          <div class="article-summary">タイ財務大臣は、国内自動車生産支援のため、車両20万台の下取りに対し1台あたり8万バーツの奨励金制度を今週発表すると表明した。これはタイの経済政策の一部であり、日本企業も多く進出するタイの自動車産業に影響を与える。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="10" onclick="showArticle(10)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-10" onchange="updateCount()">
+            <label class="check-label" for="chk-10">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: crude oil Asia</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">日本のINPEX、ADNOCとの原油供給契約を拡大 - Crude Oil Prices Today | OilPrice.com</div>
+          <div class="article-summary">日本のINPEXは、アブダビ国営石油会社（ADNOC）との原油供給契約を拡大した。これは日本のエネルギー安全保障にとって重要であり、国際的な原油市場の動向にも影響を与える可能性がある。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="11" onclick="showArticle(11)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-11" onchange="updateCount()">
+            <label class="check-label" for="chk-11">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">Bangkok Post – Business</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">Binance、タイでの事業展開に向けて現地パートナーを模索</div>
+          <div class="article-summary">Binanceは、タイ市場での事業拡大とステーブルコイン決済ソリューションなどのサービス開発のため、現地パートナーを探している。規制承認が課題だが、タイのデジタル金融市場への国際企業の参入動向として注目される。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #2d7a4f" data-cat="バイオマス/再生可能エネルギー" data-idx="12" onclick="showArticle(12)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-12" onchange="updateCount()">
+            <label class="check-label" for="chk-12">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#2d7a4f">🌿 バイオマス/再生可能エネルギー</span>
+            <span class="art-src">日刊工業新聞</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">ENEOS、SAF製造体制の最終投資決定</div>
+          <div class="article-summary">ENEOSがSAF（持続可能な航空燃料）製造体制の最終投資を決定した。SAFはバイオマスや廃棄物由来の再生可能エネルギーとして注目されており、日本のエネルギー業界における脱炭素化と再生可能エネルギーへの取り組みを示す。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="13" onclick="showArticle(13)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-13" onchange="updateCount()">
+            <label class="check-label" for="chk-13">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: crude oil Asia</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">日本とクウェート、共同原油備蓄を拡大 - ロイター</div>
+          <div class="article-summary">ロイターによると、日本とクウェートが共同原油備蓄を拡大する。これは日本のエネルギー安全保障強化策の一環であり、国際的なエネルギー市場における原油供給の安定化にも寄与する。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="14" onclick="showArticle(14)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-14" onchange="updateCount()">
+            <label class="check-label" for="chk-14">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: crude oil Asia</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">日本とクウェート、共同原油備蓄を400万バレルに拡大 - Egypt Oil & Gas</div>
+          <div class="article-summary">Egypt Oil & Gasによると、日本とクウェートは共同原油備蓄を400万バレルに拡大する。これは日本のエネルギー安全保障を強化し、中東産油国との連携を深めるもの。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="15" onclick="showArticle(15)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-15" onchange="updateCount()">
+            <label class="check-label" for="chk-15">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">日刊工業新聞</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">石連会長、原油調達多角化に賛同　有事に備え</div>
+          <div class="article-summary">石油連盟会長は、有事に備えて原油調達の多角化に賛同する意向を示した。これは日本のエネルギー安全保障政策の方向性を示唆するもので、国際エネルギー市場の安定にも関連する。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #2d7a4f" data-cat="バイオマス/再生可能エネルギー" data-idx="16" onclick="showArticle(16)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-16" onchange="updateCount()">
+            <label class="check-label" for="chk-16">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#2d7a4f">🌿 バイオマス/再生可能エネルギー</span>
+            <span class="art-src">日刊工業新聞</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">JFEエンジ、秋田県沖の洋上風力点検を受託</div>
+          <div class="article-summary">JFEエンジニアリングは、秋田県沖の洋上風力発電設備の点検業務を受託した。これは日本の再生可能エネルギー分野、特に風力発電における企業活動の進展を示す。東南アジアへの洋上風力技術輸出の可能性にも繋がり得る。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="17" onclick="showArticle(17)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-17" onchange="updateCount()">
+            <label class="check-label" for="chk-17">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
+            <span class="art-src">日刊工業新聞</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">追加利上げ時期名言避ける　日銀総裁、賃金・物価動向を見極め</div>
+          <div class="article-summary">日銀総裁は、追加利上げ時期について賃金・物価動向を見極めると述べ、明言を避けた。これは日本の金融政策に関する重要な発言であり、円相場や日本経済全体に影響を及ぼし、日タイ貿易にも間接的に関連する。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="18" onclick="showArticle(18)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-18" onchange="updateCount()">
+            <label class="check-label" for="chk-18">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">日経ビジネス</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">ホンダやデンソーが挑む「走行中給電」は日本の勝ち筋か　EVの中国依存に風穴</div>
+          <div class="article-summary">ホンダやデンソーが走行中のEVへの給電技術に挑戦。中国が席巻するEV市場で、日本がこの技術で中国依存に風穴を開け、経済安全保障を確保できるか注目される。これは日本の製造業と再生可能エネルギー技術の動向として重要。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="19" onclick="showArticle(19)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-19" onchange="updateCount()">
+            <label class="check-label" for="chk-19">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
+            <span class="art-src">newsclip: タイ経済・企業</span>
+            <span class="art-stars">★★★☆☆</span>
+          </div>
+          <div class="article-title">タイ市場特化のインバウンド支援、札幌のNISORAが事業展開</div>
+          <div class="article-summary">札幌の株式会社NISORAが、タイ市場特化の訪日外国人（インバウンド）支援事業を開始。タイ人向け不動産サイト運営と日本企業への集客支援を展開する。これは日タイ間のサービス貿易促進および企業動向に関連する。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="20" onclick="showArticle(20)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-20" onchange="updateCount()">
+            <label class="check-label" for="chk-20">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
+            <span class="art-src">Bangkok Post – Business</span>
+            <span class="art-stars">★★★☆☆</span>
+          </div>
+          <div class="article-title">中国、ビザ免除政策を2028年末まで延長</div>
+          <div class="article-summary">中国外務省は、日本を含む49か国へのビザなし入国政策を2028年末まで延長すると発表した。これは国際情勢の一部であり、日本のビジネス関係者の中国渡航にも影響を与えるが、日タイビジネスへの直接影響は限定的。</div>
         </div>
   </div>
 </div>
@@ -398,13 +601,13 @@
 </div>
 
 <footer>
-  生成: 2026-11-29 12:33 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
-  取得: 7件 / 候補: 7件 / 掲載: 6件
+  生成: 2026-12-01 20:35 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
+  取得: 166件 / 候補: 60件 / 掲載: 21件
 </footer>
 
 <script>
-const ARTICLES = [{"title": "Tsutaya Thailand sets global opening-day sales record", "title_ja": "タイのツタヤ、開店初日の売上高で世界記録を樹立", "body_ja": "BJCグループによると、ツタヤブックストアのタイ1号店が開店初日に180万バーツの売上を記録し、この日本の小売業者の世界的な歴史の中で、開店初日としては最高の売上高を達成した。", "summary_ja": "タイ初のツタヤ書店が開店初日に180万バーツの売上を記録し、日本の小売業者ツタヤの世界史上、開店初日売上高の新記録を樹立した。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3362779/tsutaya-thailand-sets-global-openingday-sales-record", "published": "2026-11-28T05:15:00+00:00", "category": "企業/ビジネス動向", "relevance_score": 5}, {"title": "From war premium to demand concerns: What is driving the sharp fall in crude oil prices? - The Economic Times", "title_ja": "戦争プレミアムから需要懸念へ：原油価格の急落を招く要因とは？ - The Economic Times", "body_ja": "戦争プレミアムから需要懸念へと状況が変化する中、原油価格の急落を招いている要因とは何だろうか？", "summary_ja": "戦争プレミアムの低下と需要懸念が重なり、原油価格が急落している。市場は供給過剰感と経済成長の鈍化による需要減退を見込んでいる。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT0dibUREWVV0WWJORGZ2QU5ZU1_366HEFTEktN0I2T0hEWHYxRElGQ0VEbkszOEdpdkVhelQ5OGdweVFaUF9oNzRTSXJ3TjdlMmVOMHJ3bkJVMk1qZTN1eWdWVFRzRkFWOWFHUjY2LWg4WkF1czI1MGQ1Zmw3bE4ydlZyR0NjbUtxSHo4czk3S3BjS0Fib2hMcl9XcXhENHFSTWl1WUVHQ2YzU3VET0szMHZoblNySW91LVFfOWZTRWdsQ0NzYnJpcjI1YVkxVS11U2llTXdWazFibm5XcElnTFotbjNSbWVXYXVlNWRzOGRkNXBicNIB_gFBVV95cUxOb1FKaWRka0U1eHpBLXRKLThtWk1mMldVSnkwUF9zWTZFQnowaTltQk03ZUFJRzdFWHFGcjgwb3R0TmlDalM5cUNJWkFDSUFPek5fTGQ3cndYN1EydFdYMThraEF0ZjByRW9QWk5mdHNVLUpwMjExMzUtU2s5OWJSemlSMXZZTGxMZ0ZrTUNGbjhHV2Q1ZkpiWXdBc0JFUmdkdEhYWVJVcTE4ZTBtREJTY2J0cnJ3YzY5WC1ucTRuQ1I3M0NLYVFiRFM3bjBQTWVnTzlXOElvZ1RVMzE0bVFaY05lbDQzQ2ExaTNhTmRMeG9PVVh1R1JyakVZQWNRdw?oc=5", "published": "2026-11-28T05:05:56+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "Govt targets EU trade deal by 2026", "title_ja": "タイ政府、2026年までにEUとの貿易協定締結を目指す", "body_ja": "タイは2026年末までに欧州連合（EU）との自由貿易協定（FTA）交渉を締結するよう推進しており、タイ製品の輸出市場へのアクセス改善を目指す一方で、国内市場を欧州企業に開放することの影響も検討している。", "summary_ja": "タイ政府は2026年末までのEUとのFTA交渉締結を目指し、タイ製品の輸出アクセス改善を図る一方、国内市場開放のEU企業への影響を検討している。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3363049/govt-targets-eu-trade-deal-by-2026", "published": "2026-11-28T21:11:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 4}, {"title": "Thailand discusses trade and legal reforms for OECD accession by 2028 - Nation Thailand", "title_ja": "タイ、2028年までのOECD加盟に向け貿易・法制度改革を議論 - Nation Thailand", "body_ja": "タイは2028年までのOECD（経済協力開発機構）加盟に向け、貿易および法制度改革について議論している。", "summary_ja": "タイは2028年までのOECD加盟を目指し、貿易制度と法制度の改革について議論を進めている。", "source": "Google: Japan Thailand", "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zX0EyejFvb3FsTWRWOWh5Yk1nckpBaUozTEE2RUZwTGc1N3NOR2pheUN6ME85WVVFVE1FaG5udm1YOUtZUjg5SmhHYndfSEN3M3pVQmVVa1daODV1aTZkeHo0MUVBR3M?oc=5", "published": "2026-11-29T02:24:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 4}, {"title": "Thailand has 24 steps left to join OECD", "title_ja": "タイ、OECD加盟まで残り24ステップ", "body_ja": "タイのアヌティン・チャーンウィーラクーン首相は、経済協力開発機構（OECD）加盟まで残り24ステップであると述べ、汚職問題に取り組むことを誓い、問題が政府の能力を超えるという批判を否定した。", "summary_ja": "タイのアヌティン首相は、OECD加盟まで残り24ステップと表明し、汚職問題への対処を誓った。問題が政府の能力を超えるとの批判を否定している。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd", "published": "2026-11-28T22:43:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 4}, {"title": "PM's note may have helped sway Trump over tariff exemptions", "title_ja": "首相のメモがトランプ氏の関税免除決定に影響を与えた可能性", "body_ja": "アヌティン・チャーンウィーラクーン首相は、ドナルド・トランプ米大統領に自ら手書きのメモを渡し、主要なタイの農産物輸出、特にジャスミン米とトウモロコシに対する追加関税免除を要請したと述べた。", "summary_ja": "タイのアヌティン首相は、トランプ米大統領に対し、ジャスミン米やトウモロコシなど主要農産物輸出に対する追加関税免除を求める手書きのメモを直接渡したと発表した。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions", "published": "2026-11-28T21:45:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 4}];
-const THIS_TAG = "20261129"; // このHTMLの日付タグ
+const ARTICLES = [{"title": "Rejig of petroleum rules nears completion", "title_ja": "石油規則の見直しが完了間近", "body_ja": "鉱物燃料局のワラコーン・ブラーモパラ局長によると、タイは年末までにアンダマン海で第26回石油探査・生産（E&P）入札ラウンドを開始する準備を進めており、石油の探査・生産に関する規則および規制の主要な見直しが完了に近づいている。", "summary_ja": "タイは石油探査・生産規則の主要な見直しを完了間近で、鉱物燃料局は年末までにアンダマン海で第26回E&P入札ラウンドを開始予定。これはタイのエネルギー政策とエネルギー安全保障に影響を与える重要な動向である。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3363989/rejig-of-petroleum-rules-nears-completion", "published": "2026-12-01T01:12:00+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters", "title_ja": "論評：アジアの海上原油輸入量が過去最高を記録、しかし燃料供給は依然ひっ迫 - ロイター", "body_ja": "論評：アジアの海上原油輸入量が過去最高を記録、しかし燃料供給は依然ひっ迫", "summary_ja": "ロイターの論評によると、アジアの海上原油輸入量が過去最高を記録したが、燃料供給は依然としてひっ迫している。これはアジア地域のエネルギー市場の需給バランスを示す重要な指標であり、タイを含む東南アジアのエネルギー価格や安全保障に影響を与える。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5", "published": "2026-12-01T08:13:19+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "Asia's Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound - Crude Oil Prices Today | OilPrice.com", "title_ja": "中東からの出荷回復によりアジアの原油輸入が過去最高を記録 - Crude Oil Prices Today | OilPrice.com", "body_ja": "中東からの出荷回復によりアジアの原油輸入が過去最高を記録", "summary_ja": "OilPrice.comによると、中東からの出荷が回復した結果、アジアの原油輸入量が過去最高を記録した。これは国際的なエネルギー市場の動向と原油価格に大きな影響を与え、アジア地域のエネルギー需給に影響する。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUxIX2FFMUFQclhQZUV0NFRtT2JoMXVBQlN6VGJVS09UTFVkTlJaUnV5TlpFYmpNWW1GNHhReFJtT1dwa0NRUlpRZExFVmo3alhvZWxIdWduX29xck1DS3ZCdDY1aXRHZkdBMEVTcjlpZ0VYbWNfWExxZ0NFcDhiTzFsTGlCczBpUGxUVGxReGQxVWhJaWp0bEx2XzJ0eTE4WV9sNlJIWWtROEFBYUUycU85Q1lQb0ZNcEF1ZF9nTElDV1R3YzJsVFBRVdIB0AFBVV95cUxNWTlBdEtpN3huTHVyVndYNHhWYTV4UnEyYkpKNHo0cHN6dzJEbXZqOEpwc3dJa1JKZVFOX2JreWVjQTN5WUJjOE9DbDhWblduNmlTTzdCMjliWjliY0xxVWxWRDFUai1KcmVGYWpfejZyMkdoc2NvVXROOWFyeXNJYWM1cW1KYnVodTFybWJCV2JYUlNVTW9XTEJyRE9lQVB6NUFORjNVdGRsbGpXcHY3RjFyRVVNSTYyX3ZNb05DeVZoeEpHQWs4Z2RLcWgyWFZh?oc=5", "published": "2026-12-01T08:45:00+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "米フォード、タイでの投資継続を表明　現地部品30億米ドル調達・B20政策を支持", "title_ja": "米フォード、タイでの投資継続を表明　現地部品30億米ドル調達・B20政策を支持", "body_ja": "【タイ】米自動車大手フォード・モーターのグローバル・トラック部門ゼネラルマネージャー、ソンドラ・サットン・フン氏らが11月30日、首相府でアヌティン・チャーンウィーラクーン首相と会談し、タイでの長期的な投資継続と事業拡大、現地部品30億米ドル調達、およびバイオディーゼル燃料B20政策への支持を表明した。", "summary_ja": "米フォード・モーターは、タイでの長期的な投資継続と事業拡大を表明。現地部品を30億米ドル調達し、タイ政府のB20バイオディーゼル政策を支持する。これはタイの製造業へのFDIと、再生可能エネルギー政策に関連する重要な動向である。", "source": "newsclip: タイ経済・企業", "link": "https://newsclip.be/thai-news/thai-economy/44911", "published": "2026-12-01T05:00:44+00:00", "category": "企業/ビジネス動向", "relevance_score": 5}, {"title": "ヤンマー、タイ財閥CPグループなど３社と基本合意　生産から販売まで一貫網構築へ", "title_ja": "ヤンマー、タイ財閥CPグループなど３社と基本合意　生産から販売まで一貫網構築へ", "body_ja": "【タイ・日本】産業機械メーカーのヤンマーホールディングス（本社：大阪市）は11月30日、タイの複合企業大手チャルン・ポカパン（CP）グループなど現地企業３社と、同国内でのフードバリューチェーン構築に向けた基本合意書を締結した。生産から販売までの一貫したネットワークを構築する。", "summary_ja": "ヤンマーホールディングスは11月30日、タイのCPグループなど現地3社とフードバリューチェーン構築に向けた基本合意書を締結。タイ国内で生産から販売までの一貫網を構築する。日タイ間の産業協業および企業戦略として重要性が高い。", "source": "newsclip: タイ経済・企業", "link": "https://newsclip.be/thai-news/thai-economy/44848", "published": "2026-11-30T17:00:45+00:00", "category": "企業/ビジネス動向", "relevance_score": 5}, {"title": "Stockpiling Energy Security: The Gulf and Asia’s Complementary Pursuits of Oil Storage - ORF Middle East", "title_ja": "エネルギー安全保障のための備蓄：湾岸諸国とアジアの石油貯蔵における補完的取り組み - ORF Middle East", "body_ja": "エネルギー安全保障のための備蓄：湾岸諸国とアジアの石油貯蔵における補完的取り組み", "summary_ja": "ORF Middle Eastの報道によると、湾岸諸国とアジアは石油備蓄を通じてエネルギー安全保障を追求しており、互いに補完的な役割を果たす。これは国際的なエネルギー市場の安定と安全保障に貢献する重要な要素である。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmRKd1A3dld4THBwYXQ1ZFUzb2pLVkNQeUo4SFBuM1poN2Y5Z1BjVERWWG9Ec3p3WTd6a1hhMTZROFJEdE9BRlJUNHhVMmpzTmYzLXB4MElHOG82Qi1ERlh4WC1qaDdsMHROWDnueGdSVkRyR1ZaQW1sOTJiTDVqc1I4SkxpOG12X2FFZ0duZnRTQi03VG9FbVdFbDNDWjlUOHlQMzFORnNZd2hFOEZkTXdYUFU?oc=5", "published": "2026-12-01T10:05:37+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "タイ開発研究所、EV使用済み電池の管理制度不備に警鐘", "title_ja": "タイ開発研究所、EV使用済み電池の管理制度不備に警鐘", "body_ja": "【タイ】タイ開発研究所（TDRI）は11月30日、タイ発電公社（EGAT）と共催したセミナーで、タイにおける電気自動車（EV）およびエネルギー貯蔵システム（ESS）用バッテリーの循環型経済に関する研究結果と政策提言を公表した。使用済みバッテリーの管理制度の不備に警鐘を鳴らしている。", "summary_ja": "タイ開発研究所は、EVおよびESS用バッテリーの循環型経済に関する研究結果と政策提言を公表。タイにおける使用済みバッテリーの管理制度の不備に警鐘を鳴らし、再生可能エネルギー普及とサプライチェーン構築の課題を指摘した。", "source": "newsclip: タイ経済・企業", "link": "https://newsclip.be/thai-news/thai-economy/44877", "published": "2026-12-01T02:30:21+00:00", "category": "バイオマス/再生可能エネルギー", "relevance_score": 5}, {"title": "デンカ、タイに新工場　アセチレンブラック60％増", "title_ja": "デンカ、タイに新工場　アセチレンブラック60％増", "body_ja": "", "summary_ja": "デンカがタイに新工場を建設し、アセチレンブラックの生産能力を60%増強する。これは日本企業のタイへの製造業投資と、タイにおける産業設備の拡大を示す重要な企業動向である。", "source": "日刊工業新聞", "link": "https://www.nikkan.co.jp/articles/view/798417", "published": "2026-11-30T20:00:00+00:00", "category": "企業/ビジネス動向", "relevance_score": 5}, {"title": "Bangchak to shut Bangkok refinery until Jan 8 after fire", "title_ja": "Bangchak、火災を受けてバンコク精製所を1月8日まで閉鎖", "body_ja": "Bangchak Corpは月曜日遅く、政府の命令を受け、火災に見舞われたバンコクのプラカノン石油精製所を1月8日まで閉鎖すると発表した。", "summary_ja": "タイのBangchak Corpは、バンコクのプラカノン石油精製所が火災に見舞われ、政府命令により1月8日まで閉鎖されると発表した。これはタイ国内の燃料供給に影響を与え、エネルギー市場およびタイの産業活動に影響を及ぼす。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3364370/bangchak-to-shut-bangkok-refinery-until-jan-8-after-fire", "published": "2026-12-01T07:39:00+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "Thailand plans incentives for 200,000 vehicle trade-ins", "title_ja": "タイ、車両20万台の下取りに奨励金計画", "body_ja": "タイ財務大臣エークニット・ニティタンプラパスは火曜日、今週中に国内自動車生産を支援するため、約20万台の車両下取りに対し1台あたり8万バーツの奨励金を提供する計画を発表すると述べた。", "summary_ja": "タイ財務大臣は、国内自動車生産支援のため、車両20万台の下取りに対し1台あたり8万バーツの奨励金制度を今週発表すると表明した。これはタイの経済政策の一部であり、日本企業も多く進出するタイの自動車産業に影響を与える。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3364461/thailand-plans-incentives-for-200000-vehicle-tradeins", "published": "2026-12-01T09:21:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 4}, {"title": "Japan's INPEX Expands Crude Oil Supply Agreement With ADNOC - Crude Oil Prices Today | OilPrice.com", "title_ja": "日本のINPEX、ADNOCとの原油供給契約を拡大 - Crude Oil Prices Today | OilPrice.com", "body_ja": "日本のINPEX、ADNOCとの原油供給契約を拡大", "summary_ja": "日本のINPEXは、アブダビ国営石油会社（ADNOC）との原油供給契約を拡大した。これは日本のエネルギー安全保障にとって重要であり、国際的な原油市場の動向にも影響を与える可能性がある。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYTRMSkw1SFlVQl9zYkd1UU9rQVBiLXNnWTJ1STNXMVNBWmNMMmo2RG5RWjZNLXFtd3lwbUFHc2pVWG1BUVRVeXBWUkdWdjhaREU1WVRvSXoyLVFzalk0QmNhdjBweERKeExWTk9EdWhrRWtCNXJBZGJ0TjlRbmhXSmVoVmU2aVVuWEwxbGJ2azl2WVozcTMwbEFkYnN1Z9IBowFBVV95cUxQa0F3VUt3cTBKYnhKSnBpRHNzUmEtVjJJcFFmZUdmck5tSlMweldaQndKMGFWVTl2RGFDemFDSnFsa3dZalZub2tNUkxGc0NtM1A2eGtVRDh3WHlYN25IUmdNX0Y0WHZIbFdBQTV1SkRVZjRHdHVFQXdLNXRpQjBISnJic2lCWERGZ1lxcHd5am9YUkhGTXUxTnNtN3JXajY4bmJB?oc=5", "published": "2026-12-01T10:30:00+00:00", "category": "エネルギー市場", "relevance_score": 4}, {"title": "Binance seeks Thai partners to develop", "title_ja": "Binance、タイでの事業展開に向けて現地パートナーを模索", "body_ja": "Binanceは、タイ市場でのプレゼンスを拡大し、国内市場に合わせたサービス（ステーブルコインベースの決済ソリューションを含む）を開発するため、現地パートナーを模索している。ただし、規制当局の承認が主要な課題として残っている。", "summary_ja": "Binanceは、タイ市場での事業拡大とステーブルコイン決済ソリューションなどのサービス開発のため、現地パートナーを探している。規制承認が課題だが、タイのデジタル金融市場への国際企業の参入動向として注目される。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3364109/binance-seeks-thai-partners-to-develop", "published": "2026-11-30T22:42:00+00:00", "category": "企業/ビジネス動向", "relevance_score": 4}, {"title": "ENEOS、SAF製造体制の最終投資決定", "title_ja": "ENEOS、SAF製造体制の最終投資決定", "body_ja": "", "summary_ja": "ENEOSがSAF（持続可能な航空燃料）製造体制の最終投資を決定した。SAFはバイオマスや廃棄物由来の再生可能エネルギーとして注目されており、日本のエネルギー業界における脱炭素化と再生可能エネルギーへの取り組みを示す。", "source": "日刊工業新聞", "link": "https://www.nikkan.co.jp/articles/view/798526", "published": "2026-11-30T20:00:00+00:00", "category": "バイオマス/再生可能エネルギー", "relevance_score": 4}, {"title": "Japan, Kuwait to expand joint crude oil stockpiling - Reuters", "title_ja": "日本とクウェート、共同原油備蓄を拡大 - ロイター", "body_ja": "日本とクウェート、共同原油備蓄を拡大", "summary_ja": "ロイターによると、日本とクウェートが共同原油備蓄を拡大する。これは日本のエネルギー安全保障強化策の一環であり、国際的なエネルギー市場における原油供給の安定化にも寄与する。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTNvMnNycWdYRjVwVVNiSGV6YkxxeGRYV1A2bHkyMVBmX1MybzlaNk9MSEt6VE5wTkZGclZHMUdtNW83NzhGR0ZSLVNLZGliaW5SQXVpS2JueTFidGhtdTJaNGpIZUxkU2FHSVdCV2JfUGRMNTVMTDNTWUJoc012VGNKSDNGa2EyeExxSzRmRDlCQnpfZGFjTzgwd1ZPdjdF?oc=5", "published": "2026-12-01T02:14:00+00:00", "category": "エネルギー市場", "relevance_score": 4}, {"title": "Japan, Kuwait to Expand Joint Crude Oil Stockpiling to 4 mmbbl - Egypt Oil & Gas", "title_ja": "日本とクウェート、共同原油備蓄を400万バレルに拡大 - Egypt Oil & Gas", "body_ja": "日本とクウェート、共同原油備蓄を400万バレルに拡大", "summary_ja": "Egypt Oil & Gasによると、日本とクウェートは共同原油備蓄を400万バレルに拡大する。これは日本のエネルギー安全保障を強化し、中東産油国との連携を深めるもの。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVlLVjRldzZjZ2pCT3o3Q0dIdlBTOVN0UHVoZElhUDVlaXRQYkxhMGh1bE9GLXF5UzVCb1ZwU0NmVGxtVjI2Z01aSW1mcjRVUkIyZXI2WGpndy1aTTRtTF9oR0F4VWNxUkdFODZGUmdzSDJXVlg0UFdxQmlPZENnRElaX1pTVUxzMDUyZHdzNlBqOFdQczZZ?oc=5", "published": "2026-12-01T07:52:30+00:00", "category": "エネルギー市場", "relevance_score": 4}, {"title": "石連会長、原油調達多角化に賛同　有事に備え", "title_ja": "石連会長、原油調達多角化に賛同　有事に備え", "body_ja": "", "summary_ja": "石油連盟会長は、有事に備えて原油調達の多角化に賛同する意向を示した。これは日本のエネルギー安全保障政策の方向性を示唆するもので、国際エネルギー市場の安定にも関連する。", "source": "日刊工業新聞", "link": "https://www.nikkan.co.jp/articles/view/798414", "published": "2026-11-30T20:00:00+00:00", "category": "エネルギー市場", "relevance_score": 4}, {"title": "JFEエンジ、秋田県沖の洋上風力点検を受託", "title_ja": "JFEエンジ、秋田県沖の洋上風力点検を受託", "body_ja": "", "summary_ja": "JFEエンジニアリングは、秋田県沖の洋上風力発電設備の点検業務を受託した。これは日本の再生可能エネルギー分野、特に風力発電における企業活動の進展を示す。東南アジアへの洋上風力技術輸出の可能性にも繋がり得る。", "source": "日刊工業新聞", "link": "https://www.nikkan.co.jp/articles/view/798506", "published": "2026-11-30T20:00:00+00:00", "category": "バイオマス/再生可能エネルギー", "relevance_score": 4}, {"title": "追加利上げ時期名言避ける　日銀総裁、賃金・物価動向を見極め", "title_ja": "追加利上げ時期名言避ける　日銀総裁、賃金・物価動向を見極め", "body_ja": "", "summary_ja": "日銀総裁は、追加利上げ時期について賃金・物価動向を見極めると述べ、明言を避けた。これは日本の金融政策に関する重要な発言であり、円相場や日本経済全体に影響を及ぼし、日タイ貿易にも間接的に関連する。", "source": "日刊工業新聞", "link": "https://www.nikkan.co.jp/articles/view/798523", "published": "2026-11-30T20:00:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 4}, {"title": "ホンダやデンソーが挑む「走行中給電」は日本の勝ち筋か　EVの中国依存に風穴", "title_ja": "ホンダやデンソーが挑む「走行中給電」は日本の勝ち筋か　EVの中国依存に風穴", "body_ja": "中国が電気自動車（EV）で自動車市場を席巻している。その背景に電池メーカーや供給網の圧倒的な存在感がある。一方、今注目が集まるのが道路を走行中の車両に充電する「走行中給電」の技術だ。電池容量を大幅に削減できると見て、経済安全保障の面でも注目されてきた。日本はこの分野で存在感を示し、中国依存に風穴を開けられるか。", "summary_ja": "ホンダやデンソーが走行中のEVへの給電技術に挑戦。中国が席巻するEV市場で、日本がこの技術で中国依存に風穴を開け、経済安全保障を確保できるか注目される。これは日本の製造業と再生可能エネルギー技術の動向として重要。", "source": "日経ビジネス", "link": "https://business.nikkei.com/atcl/gen/19/00800/113000056/", "published": "2026-11-30T20:00:00+00:00", "category": "企業/ビジネス動向", "relevance_score": 4}, {"title": "タイ市場特化のインバウンド支援、札幌のNISORAが事業展開", "title_ja": "タイ市場特化のインバウンド支援、札幌のNISORAが事業展開", "body_ja": "【日本・タイ】タイ市場に特化したインバウンド（訪日外国人）支援を手掛ける株式会社NISORA（札幌市中央区）が9月7日に設立された。タイ人向けの不動産情報サイトの運営と、日本企業を対象としたタイ向けの集客支援事業を展開する。", "summary_ja": "札幌の株式会社NISORAが、タイ市場特化の訪日外国人（インバウンド）支援事業を開始。タイ人向け不動産サイト運営と日本企業への集客支援を展開する。これは日タイ間のサービス貿易促進および企業動向に関連する。", "source": "newsclip: タイ経済・企業", "link": "https://newsclip.be/thai-news/thai-economy/44863", "published": "2026-11-30T17:01:27+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 3}, {"title": "China extends visa-free policy to end-2028", "title_ja": "中国、ビザ免除政策を2028年末まで延長", "body_ja": "北京 - 中国外務省は火曜日、フランス、カナダ、日本を含む49か国に対するビザなし入国政策を2028年12月31日まで延長すると発表した。", "summary_ja": "中国外務省は、日本を含む49か国へのビザなし入国政策を2028年末まで延長すると発表した。これは国際情勢の一部であり、日本のビジネス関係者の中国渡航にも影響を与えるが、日タイビジネスへの直接影響は限定的。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3364445/china-extends-visafree-policy-to-end2028", "published": "2026-12-01T08:59:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 3}];
+const THIS_TAG = "20261201"; // このHTMLの日付タグ
 
 // ── 日付ナビゲーション（available_dates.jsonを動的取得）──
 let AVAILABLE_DATES = [];
@@ -517,7 +720,7 @@ function renderCalendar() {
 document.addEventListener('DOMContentLoaded', loadAvailableDates);
 const CAT_ICONS  = {"ボイラー/産業設備": "🔧", "バイオマス/再生可能エネルギー": "🌿", "エネルギー市場": "⚡", "日タイ貿易/マクロ": "🤝", "企業/ビジネス動向": "🏭", "その他": "📰"};
 const CAT_COLORS = {"ボイラー/産業設備": "#b45309", "バイオマス/再生可能エネルギー": "#2d7a4f", "エネルギー市場": "#0369a1", "日タイ貿易/マクロ": "#7c3aed", "企業/ビジネス動向": "#be123c", "その他": "#555"};
-const CAT_SUMMARIES = {"日タイ貿易/マクロ": "新規動向として、タイがEUとの貿易協定締結（2026年目標）とOECD加盟（2028年目標、法制度改革）へ具体的な動きを加速。一方、米国の関税問題に対する外交的働きかけも継続。国際的な経済連携強化と輸出競争力維持への多角的な取り組みがトレンド。", "企業/ビジネス動向": "新規動向は、タイのツタヤが開店初日に世界記録を樹立したこと。これはタイにおける消費市場の活気や特定の日本ブランドへの関心の高さを象徴する。継続トレンドとしては、製造業から小売・サービス業まで、タイに進出する多様な企業の動向が注目される。", "エネルギー市場": "新規動向は、原油価格が中東紛争による「戦争プレミアム」から世界の需要減退懸念へと急落要因が変化した点。これは、継続的な中東情勢の緊迫化と石油市場の需給バランスへの注目に加え、グローバル経済減速のリスクが顕在化しつつあることを示唆する。"};
+const CAT_SUMMARIES = {"日タイ貿易/マクロ": "新規動向はタイ政府の車両下取り奨励金計画による内需喚起と、中国ビザ免除延長によるインバウンド市場への追い風。継続トレンドは、タイ政府の経済成長・産業振興重視と、日銀の金融政策における賃金・物価動向を注視する慎重姿勢。", "エネルギー市場": "新規動向は、中東からの出荷回復によるアジアの原油輸入量過去最高記録と、日本・クウェート共同備蓄拡大による安全保障の具体化。継続トレンドは、地政学的リスクを背景とした安定供給への懸念と、国内製油所火災による供給網脆弱性への対応。", "企業/ビジネス動向": "新規動向は、ヤンマーとCPグループの大規模協業やBinanceのタイ市場参入模索など、日系企業の現地パートナーシップ深化と新分野進出。継続トレンドは、タイの成長市場としての魅力に基づく多国籍企業による投資拡大と、EV関連技術開発競争の活発化。", "バイオマス/再生可能エネルギー": "新規動向は、EV使用済み電池の管理制度不備への警鐘という普及に伴う新たな課題と、ENEOSのSAF製造最終投資決定による脱炭素燃料への具体的進展。継続トレンドは、再生可能エネルギー導入推進とCO2排出削減に向けた技術開発・インフラ整備への取り組み。"};
 const GAS_URL = "https://script.google.com/macros/s/AKfycbz9Nc874Azvh8zqv5BySUGToK01aIkInocGYeqxgyyiJ-fN0YCqIW4h2E9NRkYBQ8bO/exec";
 
 let history = ["top"];
