@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>デイリーニュースダイジェスト — 2026年12月04日（Fri）</title>
+  <title>デイリーニュースダイジェスト — 2026年12月05日（Sat）</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -211,7 +211,7 @@
   <div class="nav-center">
     <button class="nav-arrow" id="prevBtn" onclick="goToDate('prev')" title="前日">‹</button>
     <button class="date-btn" onclick="toggleCalendar()" title="カレンダー">
-      📅 2026年12月04日（Fri）
+      📅 2026年12月05日（Sat）
     </button>
     <button class="nav-arrow" id="nextBtn" onclick="goToDate('next')" title="翌日">›</button>
   </div>
@@ -244,21 +244,99 @@
 <div class="page active" id="page-top">
   <div class="trend-card">
     <div class="trend-label">🌍 今日の世界トレンド</div>
-    <div class="trend-text">今日は、キオクシアの巨額自社株買いやシャープ工場売却など動きを見せる「経済・産業再編」と、ロシアの核関連施設での事故や中朝会談など緊迫する「国際情勢」が主要テーマです。国内外での企業再編や安全保障上の動向が大きな焦点となっています。（136文字）</div>
+    <div class="trend-text">今日は「地政学リスクの高まり」と「米中対立・経済の動揺」が主要テーマです。
+
+ウクライナ情勢の緊迫化や米軍機の撃墜可能性など国際的な安全保障の不安が広がる一方、米国ではトランプ政権関連の政治闘争が激化。さらに、エヌビディアの騒動を発端とするハイテク・経済不安がNYダウの下落を招き、政治と経済の両面で先行き不透明感が強まる一日となっています。（153字）</div>
   </div>
   <div class="summary-card">
     <div class="summary-label">📋 本日の関連ニュースサマリー</div>
-    <div class="summary-text">本日、関連ニュースは見つかりませんでした。</div>
+    <div class="summary-text">中東情勢に起因するエネルギー安全保障と原油市場を巡る動向が継続する中、変化・進展としてイラン戦争の影響によりIEAの石油市場見通しが激変し2026年は世界需給が縮小する見通しとなった点が挙げられます。また、新たなトピックとしてOECDによる世界経済成長見通しの上方修正や、エアアジアグループの国際線炭素サーチャージ導入、DOWAエコシステムによるタイ子会社4社の来年1月統合が浮上しました。（194字）</div>
   </div>
 
   <div class="section-head">カテゴリ別トレンド</div>
   <div class="cat-grid">
     
+        <div class="cat-card" onclick="showCategory('企業/ビジネス動向')" style="border-left:4px solid #be123c">
+          <div class="cat-card-head">
+            <span class="cat-icon">🏭</span>
+            <span class="cat-name">企業/ビジネス動向</span>
+            <span class="cat-count">2件</span>
+          </div>
+          <p class="cat-trend">DOWAの事業統合による効率化やエアアジアの環境負荷対応など、個別企業の構造改革やサステナビリティ強化が新動向。環境配慮と収益改善の両立を目指す動きが継続している。</p>
+        </div>
+        <div class="cat-card" onclick="showCategory('日タイ貿易/マクロ')" style="border-left:4px solid #7c3aed">
+          <div class="cat-card-head">
+            <span class="cat-icon">🤝</span>
+            <span class="cat-name">日タイ貿易/マクロ</span>
+            <span class="cat-count">1件</span>
+          </div>
+          <p class="cat-trend">OECDによる世界経済成長見通しの上方修正が新たなトピック。エネルギーショックや地政学リスクを抱えつつも、マクロ経済の底堅さを見込む楽観的な見方が継続トレンドとなっている。</p>
+        </div>
+        <div class="cat-card" onclick="showCategory('エネルギー市場')" style="border-left:4px solid #0369a1">
+          <div class="cat-card-head">
+            <span class="cat-icon">⚡</span>
+            <span class="cat-name">エネルギー市場</span>
+            <span class="cat-count">1件</span>
+          </div>
+          <p class="cat-trend">イラン情勢の緊迫化によるIEAの石油見通し激変が新動向。ホルムズ海峡の船舶攻撃や中東リスクに伴う供給懸念が、原油価格の下値を支える構造的なトレンドとして市場に定着している。</p>
+        </div>
   </div>
 
-  <div class="section-head">全記事一覧（0件）</div>
+  <div class="section-head">全記事一覧（4件）</div>
   <div id="all-articles">
-    <p class="no-news">本日、関連ニュースは見つかりませんでした。</p>
+    
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="0" onclick="showArticle(0)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-0" onchange="updateCount()">
+            <label class="check-label" for="chk-0">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">newsclip: タイ経済・企業</span>
+            <span class="art-stars">★★★★★</span>
+          </div>
+          <div class="article-title">DOWAエコシステム、タイ子会社4社を来年1月統合　環境・リサイクル事業の運営効率化</div>
+          <div class="article-summary">DOWAエコシステムは、タイの連結子会社4社を2027年1月1日付で統合すると発表した。新社名は「DOWA ECO-SYSTEM (THAILAND)」とし、環境・リサイクル事業の運営効率化を図る方針である。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="1" onclick="showArticle(1)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-1" onchange="updateCount()">
+            <label class="check-label" for="chk-1">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: crude oil Asia</span>
+            <span class="art-stars">★★★★★</span>
+          </div>
+          <div class="article-title">イラン戦争がIEAの石油市場見通しを激変させ、2026年は世界需給が縮小へ</div>
+          <div class="article-summary">イラン戦争の影響により、IEA（国際エネルギー機関）の石油市場見通しが大きく狂い、2026年の世界のエネルギー需給は縮小する見通しとなった。国際エネルギー情勢やエネルギー市場の動向を伝える重要なニュース。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="2" onclick="showArticle(2)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-2" onchange="updateCount()">
+            <label class="check-label" for="chk-2">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
+            <span class="art-src">Bangkok Post – Business</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">OECD、エネルギーショックにもかかわらず世界経済成長見通しを上方修正</div>
+          <div class="article-summary">OECDは、米イラン戦争に伴うエネルギーショックがあったものの、世界経済が予想を上回る拡大を見せているとして、GDP成長率見通しを再び上方修正したと発表した。マクロ経済動向やエネルギー情勢に関連する。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="3" onclick="showArticle(3)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-3" onchange="updateCount()">
+            <label class="check-label" for="chk-3">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">Bangkok Post – Business</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">エアアジアグループ、国際線で炭素サーチャージを導入へ</div>
+          <div class="article-summary">マレーシアのLCCエアアジアなどは、国連の炭素排出規制に対応するため、2027年1月中旬よりすべての国際線で座席ごとの炭素サーチャージ（追加料金）を導入すると発表した。環境規制と航空ビジネスの動向を示す。</div>
+        </div>
   </div>
 </div>
 
@@ -294,13 +372,13 @@
 </div>
 
 <footer>
-  生成: 2026-12-04 20:27 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
-  取得: 150件 / 候補: 49件 / 掲載: 0件
+  生成: 2026-12-05 13:07 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
+  取得: 20件 / 候補: 11件 / 掲載: 4件
 </footer>
 
 <script>
-const ARTICLES = [];
-const THIS_TAG = "20261204"; // このHTMLの日付タグ
+const ARTICLES = [{"title": "DOWAエコシステム、タイ子会社4社を来年1月統合　環境・リサイクル事業の運営効率化", "title_ja": "DOWAエコシステム、タイ子会社4社を来年1月統合　環境・リサイクル事業の運営効率化", "body_ja": "【タイ・日本】廃棄物の適正処理や資源リサイクル事業を手掛けるDOWAエコシステム（東京都千代田区）は12月4日、タイの連結子会社4社を2027年1月1日付で統合し、新社名を「DOWA ECO-SYSTEM (THAILA [&#8230;]", "summary_ja": "DOWAエコシステムは、タイの連結子会社4社を2027年1月1日付で統合すると発表した。新社名は「DOWA ECO-SYSTEM (THAILAND)」とし、環境・リサイクル事業の運営効率化を図る方針である。", "source": "newsclip: タイ経済・企業", "link": "https://newsclip.be/thai-news/thai-economy/45058", "published": "2026-12-04T17:00:34+00:00", "category": "企業/ビジネス動向", "relevance_score": 5}, {"source": "Google: crude oil Asia", "lang": "en", "title": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com", "title_ja": "イラン戦争がIEAの石油市場見通しを激変させ、2026年は世界需給が縮小へ", "body_ja": "イラン戦争がIEAの石油市場見通しを激変させ、2026年は世界供給と需要がともに縮小へ", "summary_ja": "イラン戦争の影響により、IEA（国際エネルギー機関）の石油市場見通しが大きく狂い、2026年の世界のエネルギー需給は縮小する見通しとなった。国際エネルギー情勢やエネルギー市場の動向を伝える重要なニュース。", "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5", "published": "2026-12-04T17:21:29+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"source": "Bangkok Post – Business", "lang": "en", "title": "OECD lifts global growth outlook despite energy shock", "title_ja": "OECD、エネルギーショックにもかかわらず世界経済成長見通しを上方修正", "body_ja": "パリ発―OECD（経済協力開発機構）は金曜日、米国・イラン戦争によるエネルギーショックにもかかわらず世界経済が拡大を続け、「予想を裏切った」として、GDP予測を再び上方修正したと発表した。", "summary_ja": "OECDは、米イラン戦争に伴うエネルギーショックがあったものの、世界経済が予想を上回る拡大を見せているとして、GDP成長率見通しを再び上方修正したと発表した。マクロ経済動向やエネルギー情勢に関連する。", "link": "https://www.bangkokpost.com/business/general/3366486/oecd-lifts-global-growth-outlook-despite-energy-shock", "published": "2026-12-04T10:45:00+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 4}, {"source": "Bangkok Post – Business", "lang": "en", "title": "AirAsia and affiliates to add carbon surcharge on international routes", "title_ja": "エアアジアグループ、国際線で炭素サーチャージを導入へ", "body_ja": "マレーシアの格安航空会社（LCC）エアアジアは金曜日、国連が支援する炭素排出規制スキームを遵守するため、1月中旬からすべての国際線で座席ごとに義務的な炭素サーチャージを導入すると発表した。", "summary_ja": "マレーシアのLCCエアアジアなどは、国連の炭素排出規制に対応するため、2027年1月中旬よりすべての国際線で座席ごとの炭素サーチャージ（追加料金）を導入すると発表した。環境規制と航空ビジネスの動向を示す。", "link": "https://www.bangkokpost.com/business/general/3366420/airasia-and-affiliates-to-add-carbon-surcharge-on-international-routes", "published": "2026-12-04T08:49:00+00:00", "category": "企業/ビジネス動向", "relevance_score": 4}];
+const THIS_TAG = "20261205"; // このHTMLの日付タグ
 
 // ── 日付ナビゲーション（available_dates.jsonを動的取得）──
 let AVAILABLE_DATES = [];
@@ -413,7 +491,7 @@ function renderCalendar() {
 document.addEventListener('DOMContentLoaded', loadAvailableDates);
 const CAT_ICONS  = {"ボイラー/産業設備": "🔧", "バイオマス/再生可能エネルギー": "🌿", "エネルギー市場": "⚡", "日タイ貿易/マクロ": "🤝", "企業/ビジネス動向": "🏭", "その他": "📰"};
 const CAT_COLORS = {"ボイラー/産業設備": "#b45309", "バイオマス/再生可能エネルギー": "#2d7a4f", "エネルギー市場": "#0369a1", "日タイ貿易/マクロ": "#7c3aed", "企業/ビジネス動向": "#be123c", "その他": "#555"};
-const CAT_SUMMARIES = {};
+const CAT_SUMMARIES = {"企業/ビジネス動向": "DOWAの事業統合による効率化やエアアジアの環境負荷対応など、個別企業の構造改革やサステナビリティ強化が新動向。環境配慮と収益改善の両立を目指す動きが継続している。", "日タイ貿易/マクロ": "OECDによる世界経済成長見通しの上方修正が新たなトピック。エネルギーショックや地政学リスクを抱えつつも、マクロ経済の底堅さを見込む楽観的な見方が継続トレンドとなっている。", "エネルギー市場": "イラン情勢の緊迫化によるIEAの石油見通し激変が新動向。ホルムズ海峡の船舶攻撃や中東リスクに伴う供給懸念が、原油価格の下値を支える構造的なトレンドとして市場に定着している。"};
 const GAS_URL = "https://script.google.com/macros/s/AKfycbz9Nc874Azvh8zqv5BySUGToK01aIkInocGYeqxgyyiJ-fN0YCqIW4h2E9NRkYBQ8bO/exec";
 
 let history = ["top"];
