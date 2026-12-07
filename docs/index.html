@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>デイリーニュースダイジェスト — 2026年12月06日（Sun）</title>
+  <title>デイリーニュースダイジェスト — 2026年12月07日（Mon）</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -211,7 +211,7 @@
   <div class="nav-center">
     <button class="nav-arrow" id="prevBtn" onclick="goToDate('prev')" title="前日">‹</button>
     <button class="date-btn" onclick="toggleCalendar()" title="カレンダー">
-      📅 2026年12月06日（Sun）
+      📅 2026年12月07日（Mon）
     </button>
     <button class="nav-arrow" id="nextBtn" onclick="goToDate('next')" title="翌日">›</button>
   </div>
@@ -244,29 +244,35 @@
 <div class="page active" id="page-top">
   <div class="trend-card">
     <div class="trend-label">🌍 今日の世界トレンド</div>
-    <div class="trend-text">今日は「地政学リスク・国際安全保障」と「AI・先端テクノロジーの動向」が主要テーマです。
-
-ウクライナ情勢や米軍機墜落、パキスタンでの襲撃事件など国際的な緊張が高まる一方、日米の防衛・政治体制の移行やAIの脆弱性・脅威に関する報道が目立ち、世界的な安全保障と技術ガバナンスの再構築が大きな焦点となっています。</div>
+    <div class="trend-text">今日はイスラエル政局の転換点や中東情勢の緊迫化といった「国際情勢の動揺」、米国の上院重鎮の引退や株取引時間の延長など「米国の政治・経済の節目」、そして暗号資産の急落やハイエンドPCによるAI実測といった「先端テクノロジー・金融市場の不安定さ」が主要テーマです。（149字）</div>
   </div>
   <div class="summary-card">
     <div class="summary-label">📋 本日の関連ニュースサマリー</div>
-    <div class="summary-text">中東情勢に起因するエネルギー安全保障と原油市場を巡る動向が継続しています。新トピックは確認されず、変化・進展としては、前日までの原油相場上昇やPTTとバーンジャークによる値上げの流れを受け、イラン戦争の影響でIEAの石油市場見通しが覆り、2026年は世界的な需給が縮小する見通しへとさらに深刻化した点が挙げられます。タイ市場や日タイビジネスへの波及にも警戒が必要です。（179字）</div>
+    <div class="summary-text">中東情勢の緊迫化に伴うエネルギー安全保障と原油市場の動向が継続しています。変化・進展としては、イラン戦争の影響を受けIEAの石油市場見通しが覆り、2026年は世界的需給が縮小する見通しへと深刻化し、日本も湾岸地域の石油備蓄拡大に動き出しました。今日新たに出てきたトピックでは、データセンターの長期見通しに対する強気な姿勢の一方で、規則の不透明さが撤退リスクとして浮上しています。（188字）</div>
   </div>
 
   <div class="section-head">カテゴリ別トレンド</div>
   <div class="cat-grid">
     
+        <div class="cat-card" onclick="showCategory('企業/ビジネス動向')" style="border-left:4px solid #be123c">
+          <div class="cat-card-head">
+            <span class="cat-icon">🏭</span>
+            <span class="cat-name">企業/ビジネス動向</span>
+            <span class="cat-count">2件</span>
+          </div>
+          <p class="cat-trend">新動向として規則の不透明さによる撤退リスクが浮上する一方、データセンターの長期見通しに対する強気な見方は継続している。（102文字）</p>
+        </div>
         <div class="cat-card" onclick="showCategory('エネルギー市場')" style="border-left:4px solid #0369a1">
           <div class="cat-card-head">
             <span class="cat-icon">⚡</span>
             <span class="cat-name">エネルギー市場</span>
-            <span class="cat-count">1件</span>
+            <span class="cat-count">2件</span>
           </div>
-          <p class="cat-trend">中東情勢の緊迫化とイラン戦争による供給懸念から原油相場が80ドル台へ上昇し、IEAの見通しも大きく変化した。地政学リスクが主導する短期的な価格高騰が継続する一方、中長期的な需給構造の縮小が新たな動向として浮上している。</p>
+          <p class="cat-trend">イラン戦争を契機とした中東リスクへの即座な備蓄拡大という新動向が見られ、IEA予測を覆す2026年の世界需給縮小トレンドが加速している。（106文字）</p>
         </div>
   </div>
 
-  <div class="section-head">全記事一覧（1件）</div>
+  <div class="section-head">全記事一覧（4件）</div>
   <div id="all-articles">
     
         <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="0" onclick="showArticle(0)">
@@ -279,8 +285,47 @@
             <span class="art-src">Google: crude oil Asia</span>
             <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">イラン戦争がIEAの石油市場見通しを覆す、2026年は世界的な需給が縮小へ</div>
-          <div class="article-summary">イラン戦争の勃発により、国際エネルギー機関（IEA）の石油市場見通しに大きな影響が出ている。2026年には世界の石油需給が縮小する見通しであり、中東情勢の緊迫化が国際エネルギー市場や産油国動向、エネルギー安全保障に深刻な影響を与えていることを示している。</div>
+          <div class="article-title">イラン戦争がIEAの石油市場見通しを覆す、2026年は世界的な需要と供給が縮小へ</div>
+          <div class="article-summary">イランにおける紛争の影響により、国際エネルギー機関（IEA）の石油市場見通しが大きく覆され、2026年の世界の石油需給は縮小する見通しとなりました。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="1" onclick="showArticle(1)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-1" onchange="updateCount()">
+            <label class="check-label" for="chk-1">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: crude oil Asia</span>
+            <span class="art-stars">★★★★★</span>
+          </div>
+          <div class="article-title">日本、中東リスクの高まりを受け湾岸地域の石油備蓄を拡大</div>
+          <div class="article-summary">中東情勢の緊張とリスクの高まりを受け、日本はエネルギー安全保障の一環として、湾岸地域における石油備蓄の拡大を行っています。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="2" onclick="showArticle(2)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-2" onchange="updateCount()">
+            <label class="check-label" for="chk-2">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">Bangkok Post – Business</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">アナリスト、データセンターの長期見通しに強気</div>
+          <div class="article-summary">タイのデータセンター投資の見通しについて、AIや半導体リスクにもかかわらずアナリストは楽観視しています。電力の確保やインフラ整備、財務規律が今後の成長を左右する重要な鍵となります。</div>
+        </div>
+        <div class="article-item" style="border-left:3px solid #be123c" data-cat="企業/ビジネス動向" data-idx="3" onclick="showArticle(3)">
+          <div class="check-wrap" onclick="event.stopPropagation()">
+            <input type="checkbox" id="chk-3" onchange="updateCount()">
+            <label class="check-label" for="chk-3">保存する</label>
+          </div>
+          <div class="article-meta">
+            <span class="art-cat" style="color:#be123c">🏭 企業/ビジネス動向</span>
+            <span class="art-src">Bangkok Post – Business</span>
+            <span class="art-stars">★★★★☆</span>
+          </div>
+          <div class="article-title">データセンター規則の不透明さが撤退のリスクに</div>
+          <div class="article-summary">ハイテク業界のリーダーらは、タイ政府が新しいデータセンターに関する規制や遵守事項を明確にしない場合、外国投資家が静かに撤退するリスクがあると警告を発しています。</div>
         </div>
   </div>
 </div>
@@ -317,13 +362,13 @@
 </div>
 
 <footer>
-  生成: 2026-12-06 12:43 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
-  取得: 2件 / 候補: 2件 / 掲載: 1件
+  生成: 2026-12-07 13:03 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
+  取得: 144件 / 候補: 43件 / 掲載: 4件
 </footer>
 
 <script>
-const ARTICLES = [{"title": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com", "title_ja": "イラン戦争がIEAの石油市場見通しを覆す、2026年は世界的な需給が縮小へ", "body_ja": "イラン戦争がIEAの石油市場見通しを覆す、2026年は世界的な需給が縮小へ", "summary_ja": "イラン戦争の勃発により、国際エネルギー機関（IEA）の石油市場見通しに大きな影響が出ている。2026年には世界の石油需給が縮小する見通しであり、中東情勢の緊迫化が国際エネルギー市場や産油国動向、エネルギー安全保障に深刻な影響を与えていることを示している。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5", "published": "2026-12-05T17:41:23+00:00", "category": "エネルギー市場", "relevance_score": 5}];
-const THIS_TAG = "20261206"; // このHTMLの日付タグ
+const ARTICLES = [{"title": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com", "title_ja": "イラン戦争がIEAの石油市場見通しを覆す、2026年は世界的な需要と供給が縮小へ", "body_ja": "イラン戦争がIEA（国際エネルギー機関）の石油市場見通しを覆し、2026年には世界の需給が縮小する見通しとなった。", "summary_ja": "イランにおける紛争の影響により、国際エネルギー機関（IEA）の石油市場見通しが大きく覆され、2026年の世界の石油需給は縮小する見通しとなりました。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5", "published": "2026-12-06T12:46:58+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "Japan Expands Gulf Oil Storage as Middle East Risks Grow - Demokratis.co.id", "title_ja": "日本、中東リスクの高まりを受け湾岸地域の石油備蓄を拡大", "body_ja": "中東地域のリスクが高まる中、日本は湾岸地域における石油備蓄の拡大を進めている。", "summary_ja": "中東情勢の緊張とリスクの高まりを受け、日本はエネルギー安全保障の一環として、湾岸地域における石油備蓄の拡大を行っています。", "source": "Google: crude oil Asia", "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zVDVNLVlPM21nRlhUaGNLOEtpNGhjN3p2d0phQzhOaEpxYUlZRy12a2JpaDl0QWo2eG5RUGlmaHEtSUFsejMyaEktdGZ6dE9uRkxCVXNqMWNkXzF0bTlRX01HNHd6bUZYUGM4?oc=5", "published": "2026-12-07T01:15:24+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "Analysts upbeat about long-term data centre outlook", "title_ja": "アナリスト、データセンターの長期見通しに強気", "body_ja": "アナリストらは、世界的な人工知能（AI）関連のリスクや半導体の緊張にもかかわらず、タイの長期的なデータセンター投資見通しについて楽観視を維持している。電力の可用性、インフラの準備状況、財務規律が関連セクターの勝者を決定づける重要な要素として浮上している。", "summary_ja": "タイのデータセンター投資の見通しについて、AIや半導体リスクにもかかわらずアナリストは楽観視しています。電力の確保やインフラ整備、財務規律が今後の成長を左右する重要な鍵となります。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/investment/3367780/analysts-upbeat-about-longterm-data-centre-outlook", "published": "2026-12-07T00:08:00+00:00", "category": "企業/ビジネス動向", "relevance_score": 4}, {"title": "Lack of clarity on data centre rules risks an exodus", "title_ja": "データセンター規則の不透明さが撤退のリスクに", "body_ja": "ハイテク業界のリーダーらは、タイ政府が新しいデータセンター規則やその遵守方法を明確に示さない限り、外国投資家による「静かな撤退」に直面する可能性があると警告している。", "summary_ja": "ハイテク業界のリーダーらは、タイ政府が新しいデータセンターに関する規制や遵守事項を明確にしない場合、外国投資家が静かに撤退するリスクがあると警告を発しています。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3367785/lack-of-clarity-on-data-centre-rules-risks-an-exodus", "published": "2026-12-06T23:03:00+00:00", "category": "企業/ビジネス動向", "relevance_score": 4}];
+const THIS_TAG = "20261207"; // このHTMLの日付タグ
 
 // ── 日付ナビゲーション（available_dates.jsonを動的取得）──
 let AVAILABLE_DATES = [];
@@ -436,7 +481,7 @@ function renderCalendar() {
 document.addEventListener('DOMContentLoaded', loadAvailableDates);
 const CAT_ICONS  = {"ボイラー/産業設備": "🔧", "バイオマス/再生可能エネルギー": "🌿", "エネルギー市場": "⚡", "日タイ貿易/マクロ": "🤝", "企業/ビジネス動向": "🏭", "その他": "📰"};
 const CAT_COLORS = {"ボイラー/産業設備": "#b45309", "バイオマス/再生可能エネルギー": "#2d7a4f", "エネルギー市場": "#0369a1", "日タイ貿易/マクロ": "#7c3aed", "企業/ビジネス動向": "#be123c", "その他": "#555"};
-const CAT_SUMMARIES = {"エネルギー市場": "中東情勢の緊迫化とイラン戦争による供給懸念から原油相場が80ドル台へ上昇し、IEAの見通しも大きく変化した。地政学リスクが主導する短期的な価格高騰が継続する一方、中長期的な需給構造の縮小が新たな動向として浮上している。"};
+const CAT_SUMMARIES = {"企業/ビジネス動向": "新動向として規則の不透明さによる撤退リスクが浮上する一方、データセンターの長期見通しに対する強気な見方は継続している。（102文字）", "エネルギー市場": "イラン戦争を契機とした中東リスクへの即座な備蓄拡大という新動向が見られ、IEA予測を覆す2026年の世界需給縮小トレンドが加速している。（106文字）"};
 const GAS_URL = "https://script.google.com/macros/s/AKfycbz9Nc874Azvh8zqv5BySUGToK01aIkInocGYeqxgyyiJ-fN0YCqIW4h2E9NRkYBQ8bO/exec";
 
 let history = ["top"];
