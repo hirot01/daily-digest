@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>デイリーニュースダイジェスト — 2026年12月24日（Thu）</title>
+  <title>デイリーニュースダイジェスト — 2026年12月25日（Fri）</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap');
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -211,7 +211,7 @@
   <div class="nav-center">
     <button class="nav-arrow" id="prevBtn" onclick="goToDate('prev')" title="前日">‹</button>
     <button class="date-btn" onclick="toggleCalendar()" title="カレンダー">
-      📅 2026年12月24日（Thu）
+      📅 2026年12月25日（Fri）
     </button>
     <button class="nav-arrow" id="nextBtn" onclick="goToDate('next')" title="翌日">›</button>
   </div>
@@ -242,10 +242,15 @@
 
 <!-- TOP PAGE -->
 <div class="page active" id="page-top">
-  
+  <div class="trend-card">
+    <div class="trend-label">🌍 今日の世界トレンド</div>
+    <div class="trend-text">今日は「国際情勢・安全保障の緊迫化」と「国内の制度改革・経済動向」が主要テーマです。
+
+外交・国際面では、露ウクライナ情勢や米国のキューバ対応など緊密化する地政学リスクが目立ちます。国内では、在日米軍再編の動きや日産の提携問題、さらに高齢者医療の負担見直しや税収過去最高を控えた予算案などの政策・経済課題が大きく取り上げられています。（163文字）</div>
+  </div>
   <div class="summary-card">
     <div class="summary-label">📋 本日の関連ニュースサマリー</div>
-    <div class="summary-text">エネルギー安全保障とマクロ経済リスクへの警戒感が継続する中、変化・進展としてはタイ中銀が5会合連続で政策金利を1.00％に据え置き、27年の成長率見通しを2.4％に引き上げた点が挙げられる。今日新たに出てきたトピックでは、日揮HD会長が指摘する技術者不足や、タイのPTTによる米ベンチャー・グローバルとの20年のLNG購入契約締結が浮上し、エネルギー調達とリスク対応の重要性が一段と高まっている。（192字）</div>
+    <div class="summary-text">エネルギー安全保障への警戒感が継続する中、変化・進展としてはタイ財務省が税収好調を背景に付加価値税の引き上げを見送り、中期財政計画を改定した点が挙げられる。今日新たに出てきたトピックでは、タイ石油公社（PTT）が天然ガス価格へ40億バーツの補助金を計画したことが浮上した。また、米ベンチャー・グローバルとの20年のLNG長期売買契約において丸紅が参画するなど、日タイ共同でのエネルギー調達を進める動きも確認されている。（197字）</div>
   </div>
 
   <div class="section-head">カテゴリ別トレンド</div>
@@ -255,9 +260,9 @@
           <div class="cat-card-head">
             <span class="cat-icon">⚡</span>
             <span class="cat-name">エネルギー市場</span>
-            <span class="cat-count">4件</span>
+            <span class="cat-count">3件</span>
           </div>
-          <p class="cat-trend">ホルムズ封鎖や台湾有事を想定した調達多様化が新規動向。LNG等の化石燃料確保と技術者不足への対応を進めつつ、再エネ移行への備えが継続トレンド。</p>
+          <p class="cat-trend">新規動向としてタイPTT等の米社との大型LNG長期契約締結や補助金計画が浮上。継続トレンドとして、地政学リスクを背景としたエネルギー調達の多様化や、再生エネ・LNG需要の拡大が活発化している。</p>
         </div>
         <div class="cat-card" onclick="showCategory('日タイ貿易/マクロ')" style="border-left:4px solid #7c3aed">
           <div class="cat-card-head">
@@ -265,25 +270,25 @@
             <span class="cat-name">日タイ貿易/マクロ</span>
             <span class="cat-count">1件</span>
           </div>
-          <p class="cat-trend">中銀の金利据え置きと成長率引き上げが新規動向。タイ経済の底堅さを背景に、安定的な金融政策と持続的成長の模索が継続トレンドとして続いている。</p>
+          <p class="cat-trend">新規動向としてタイ財務省によるVAT引き上げ見送りと中期財政計画改定が示された。継続トレンドとして、底堅い税収を背景にした景気配慮型のマクロ経済運営や、日タイ間の貿易・生産体制の再構築が続いている。</p>
         </div>
   </div>
 
-  <div class="section-head">全記事一覧（5件）</div>
+  <div class="section-head">全記事一覧（4件）</div>
   <div id="all-articles">
     
-        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="0" onclick="showArticle(0)">
+        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="0" onclick="showArticle(0)">
           <div class="check-wrap" onclick="event.stopPropagation()">
             <input type="checkbox" id="chk-0" onchange="updateCount()">
             <label class="check-label" for="chk-0">保存する</label>
           </div>
           <div class="article-meta">
-            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
-            <span class="art-src">newsclip: タイ経済・企業</span>
+            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
+            <span class="art-src">Google: Japan Thailand</span>
             <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">タイ中銀、5会合連続で政策金利1.00％据え置き　27年の成長率見通しは2.4％に引き上げ</div>
-          <div class="article-summary">タイ中央銀行は12月23日の金融政策委員会で、政策金利を1.00％に据え置くことを全会一致で決定した。据え置きは5会合連続となり、2027年の経済成長率見通しは2.4％に引き上げられた。</div>
+          <div class="article-title">米ベンチャー・グローバル、日本の丸紅およびタイのPTTと20年のLNG契約を締結</div>
+          <div class="article-summary">米液化天然ガス（LNG）大手のベンチャー・グローバルは、日本の丸紅およびタイ石油公社（PTT）との間で、20年の長期LNG売買契約を締結した。日タイ両国のエネルギー安全保障やLNG調達動向に直結する重要案件である。</div>
         </div>
         <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="1" onclick="showArticle(1)">
           <div class="check-wrap" onclick="event.stopPropagation()">
@@ -292,11 +297,11 @@
           </div>
           <div class="article-meta">
             <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
-            <span class="art-src">日経ビジネス</span>
+            <span class="art-src">newsclip: タイ経済・企業</span>
             <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">中国、ゾンビ船も使い原油調達多様化　在庫積み増し再開は「台湾有事の備えか」</div>
-          <div class="article-summary">2026年に米国の軍事行動でベネズエラやイラン産原油の調達が制限された中国は、原油調達の多様化を進めた。11月には原油在庫の積み増しを再開し、台湾有事に備えた動きとして地政学リスクが注目されている。</div>
+          <div class="article-title">タイ石油公社、米ベンチャー・グローバルとLNGの20年長期売買契約を締結</div>
+          <div class="article-summary">タイ石油公社（PTT）は、子会社を通じ米ベンチャー・グローバルとLNGの20年長期売買契約を締結した。国際エネルギー情勢が変動する中、タイのエネルギー確保と安定供給に向けた重要な動きとして注目される。</div>
         </div>
         <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="2" onclick="showArticle(2)">
           <div class="check-wrap" onclick="event.stopPropagation()">
@@ -308,34 +313,21 @@
             <span class="art-src">Bangkok Post – Business</span>
             <span class="art-stars">★★★★★</span>
           </div>
-          <div class="article-title">タイのPTT、米ベンチャー・グローバルと20年のLNG購入契約を締結</div>
-          <div class="article-summary">タイの国営石油・ガス大手PTTは、地政学的不確実性の中でのガス供給確保を目的とし、米国のベンチャー・グローバルとの間で20年間の液化天然ガス（LNG）長期購入契約を締結した。</div>
+          <div class="article-title">PTT、天然ガス価格へ40億バーツの補助金を計画</div>
+          <div class="article-summary">タイ石油公社（PTT）は、世界的なエネルギー市場の価格変動に対応するため、2027年1月から4月にかけて天然ガス価格の補助金として40億バーツを拠出すると発表した。政府の電気料金負担軽減策を支援する。</div>
         </div>
-        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="3" onclick="showArticle(3)">
+        <div class="article-item" style="border-left:3px solid #7c3aed" data-cat="日タイ貿易/マクロ" data-idx="3" onclick="showArticle(3)">
           <div class="check-wrap" onclick="event.stopPropagation()">
             <input type="checkbox" id="chk-3" onchange="updateCount()">
             <label class="check-label" for="chk-3">保存する</label>
           </div>
           <div class="article-meta">
-            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
-            <span class="art-src">日経ビジネス</span>
-            <span class="art-stars">★★★★★</span>
-          </div>
-          <div class="article-title">［新連載］商船三井社長「ホルムズ封鎖長期化でエネルギー輸送構造転換も」</div>
-          <div class="article-summary">商船三井の田村城太郎社長は、ホルムズ海峡の危機の長期化が世界のエネルギー輸送に与える影響について言及し、エネルギー輸送構造の根本的な転換につながる可能性があるとの見解を示した。</div>
-        </div>
-        <div class="article-item" style="border-left:3px solid #0369a1" data-cat="エネルギー市場" data-idx="4" onclick="showArticle(4)">
-          <div class="check-wrap" onclick="event.stopPropagation()">
-            <input type="checkbox" id="chk-4" onchange="updateCount()">
-            <label class="check-label" for="chk-4">保存する</label>
-          </div>
-          <div class="article-meta">
-            <span class="art-cat" style="color:#0369a1">⚡ エネルギー市場</span>
-            <span class="art-src">日経ビジネス</span>
+            <span class="art-cat" style="color:#7c3aed">🤝 日タイ貿易/マクロ</span>
+            <span class="art-src">newsclip: タイ経済・企業</span>
             <span class="art-stars">★★★★☆</span>
           </div>
-          <div class="article-title">日揮HD会長「LNG好況も技術者不足が壁に」　採算重視で受注案件を選別</div>
-          <div class="article-summary">日揮ホールディングスの佐藤雅之会長兼社長が2027年の展望を語り、LNGや半導体関連の設備投資が活況を維持する一方、インフレや技術者不足が成長の壁となり、採算重視の案件選別を進める方針を示した。</div>
+          <div class="article-title">タイ財務省、付加価値税引き上げを見送り　税収好調で中期財政計画を改定</div>
+          <div class="article-summary">タイ財務省財政政策庁は、2026会計年度の好調な税収実績を受け、計画していた付加価値税（VAT）の引き上げを当面見送ると発表した。中期財政計画の改定により、国内マクロ経済や消費動向への影響が緩和される。</div>
         </div>
   </div>
 </div>
@@ -372,13 +364,13 @@
 </div>
 
 <footer>
-  生成: 2026-12-24 12:01 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
-  取得: 110件 / 候補: 38件 / 掲載: 5件
+  生成: 2026-12-25 11:55 JST　｜　ソース: RSS自動巡回 + Gemini AI　｜
+  取得: 135件 / 候補: 51件 / 掲載: 4件
 </footer>
 
 <script>
-const ARTICLES = [{"title": "タイ中銀、5会合連続で政策金利1.00％据え置き　27年の成長率見通しは2.4％に引き上げ", "title_ja": "タイ中銀、5会合連続で政策金利1.00％据え置き　27年の成長率見通しは2.4％に引き上げ", "body_ja": "【タイ】タイ中央銀行（BOT）は12月23日の金融政策委員会（MPC）会合で、政策金利（翌日物レポ金利）を1.00％に据え置くことを全会一致で決定した。据え置きは5会合連続。 ドーン・ナーコーンタップMPC事務局長（中 [&#8230;]", "summary_ja": "タイ中央銀行は12月23日の金融政策委員会で、政策金利を1.00％に据え置くことを全会一致で決定した。据え置きは5会合連続となり、2027年の経済成長率見通しは2.4％に引き上げられた。", "source": "newsclip: タイ経済・企業", "link": "https://newsclip.be/thai-news/thai-economy/45711", "published": "2026-12-23T10:00:16+00:00", "category": "日タイ貿易/マクロ", "relevance_score": 5}, {"title": "中国、ゾンビ船も使い原油調達多様化　在庫積み増し再開は「台湾有事の備えか」　 (Business Intelligence)", "title_ja": "中国、ゾンビ船も使い原油調達多様化　在庫積み増し再開は「台湾有事の備えか」", "body_ja": "2026年は米国の軍事行動により、中国がベネズエラやイラン産の安い原油を調達できなくなるエネルギー地政学の転換点だった。中国はそれまで原油備蓄を過去最高水準に積み上げていていたが、取り崩しに動いた。ただ、関係者が「台湾有事に備えた動き」と見る原油在庫の積み増しを中国は11月に再び始めた。世界のエネルギー構造がどう変わるかが、27年の地政学リスクを左右する。", "summary_ja": "2026年に米国の軍事行動でベネズエラやイラン産原油の調達が制限された中国は、原油調達の多様化を進めた。11月には原油在庫の積み増しを再開し、台湾有事に備えた動きとして地政学リスクが注目されている。", "source": "日経ビジネス", "link": "https://business.nikkei.com/atcl/gen/19/00869/122100024/", "published": "2026-12-23T20:00:00+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "PTT, Venture Global sign 20-year LNG agreement", "title_ja": "タイのPTT、米ベンチャー・グローバルと20年のLNG購入契約を締結", "body_ja": "National oil and gas conglomerate PTT Plc has signed a 20-year liquefied natural gas (LNG) purchase contract with US-based Venture Global to secure gas supply amid geopolitical uncertainty.", "summary_ja": "タイの国営石油・ガス大手PTTは、地政学的不確実性の中でのガス供給確保を目的とし、米国のベンチャー・グローバルとの間で20年間の液化天然ガス（LNG）長期購入契約を締結した。", "source": "Bangkok Post – Business", "link": "https://www.bangkokpost.com/business/general/3378041/ptt-venture-global-sign-20year-lng-agreement", "published": "2026-12-23T23:56:00+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "［新連載］商船三井社長「ホルムズ封鎖長期化でエネルギー輸送構造転換も」 (2027年を読む)", "title_ja": "［新連載］商船三井社長「ホルムズ封鎖長期化でエネルギー輸送構造転換も」", "body_ja": "「ホルムズ海峡の経済的な価値自体が変わっていく」―――。商船三井の田村城太郎社長は、危機の長期化が世界のエネルギー輸送にもたらす変化をこう語る。", "summary_ja": "商船三井の田村城太郎社長は、ホルムズ海峡の危機の長期化が世界のエネルギー輸送に与える影響について言及し、エネルギー輸送構造の根本的な転換につながる可能性があるとの見解を示した。", "source": "日経ビジネス", "link": "https://business.nikkei.com/atcl/gen/19/00971/122100002/", "published": "2026-12-23T08:00:00+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"title": "日揮HD会長「LNG好況も技術者不足が壁に」　採算重視で受注案件を選別 (2027年を読む)", "title_ja": "日揮HD会長「LNG好況も技術者不足が壁に」　採算重視で受注案件を選別", "body_ja": "2027年もLNGや半導体関連の設備投資は活況が続きそうだ。一方、インフレや人手不足が成長の足かせとなる。日揮ホールディングス（HD）の佐藤雅之会長兼社長に、27年の産業界の展望と課題を聞いた。", "summary_ja": "日揮ホールディングスの佐藤雅之会長兼社長が2027年の展望を語り、LNGや半導体関連の設備投資が活況を維持する一方、インフレや技術者不足が成長の壁となり、採算重視の案件選別を進める方針を示した。", "source": "日経ビジネス", "link": "https://business.nikkei.com/atcl/gen/19/00971/122100001/", "published": "2026-12-23T20:00:00+00:00", "category": "エネルギー市場", "relevance_score": 4}];
-const THIS_TAG = "20261224"; // このHTMLの日付タグ
+const ARTICLES = [{"title": "Venture Global signs 20-year LNG deals with Japan’s Marubeni and Thailand’s PTT - PrimeXBT", "title_ja": "米ベンチャー・グローバル、日本の丸紅およびタイのPTTと20年のLNG契約を締結", "body_ja": "Venture Global signs 20-year LNG deals with Japan’s Marubeni and Thailand’s PTT  PrimeXBT", "summary_ja": "米液化天然ガス（LNG）大手のベンチャー・グローバルは、日本の丸紅およびタイ石油公社（PTT）との間で、20年の長期LNG売買契約を締結した。日タイ両国のエネルギー安全保障やLNG調達動向に直結する重要案件である。", "source": "Google: Japan Thailand", "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlhwOGRnX2duUmMxSnEtRHFDZDFRQlhSRFI0RGJjVTdDZVA4cW9mOXB3dExad1JsWnh4Z2JWV2tCMDZYSkdUZG45Z3pnWktGdm15RzFfWnFMRHZtbGFXU0dzaklsZGZTOFZNT3VSWG5TS2d4MW1NRlExTkhnRDZMSHBMc0N5Z3R0dXpDWVFQS21ZU2tuNnVNNlJPWlNqRndTX0d3ZXBKaw?oc=5", "published": "2026-12-24T17:02:03+00:00", "category": "エネルギー市場", "relevance_score": 5}, {"source": "newsclip: タイ経済・企業", "lang": "ja", "title": "タイ石油公社、米ベンチャー・グローバルとLNGの20年長期売買契約を締結", "body": "【タイ・米国】タイ石油公社（PTT）は12月22日（米国時間）、完全子会社のPTTインターナショナル・トレーディング（PTTT）を通じ、米液化天然ガス（LNG）大手のベンチャー・グローバルとLNGの長期売買契約（SPA） [...]", "link": "https://newsclip.be/thai-news/thai-economy/45728", "published": "2026-12-24T03:30:12+00:00", "summary_ja": "タイ石油公社（PTT）は、子会社を通じ米ベンチャー・グローバルとLNGの20年長期売買契約を締結した。国際エネルギー情勢が変動する中、タイのエネルギー確保と安定供給に向けた重要な動きとして注目される。", "title_ja": "タイ石油公社、米ベンチャー・グローバルとLNGの20年長期売買契約を締結", "body_ja": "【タイ・米国】タイ石油公社（PTT）は12月22日（米国時間）、完全子会社のPTTインターナショナル・トレーディング（PTTT）を通じ、米液化天然ガス（LNG）大手のベンチャー・グローバルとLNGの長期売買契約（SPA） [...]", "category": "エネルギー市場", "relevance_score": 5}, {"source": "Bangkok Post – Business", "lang": "en", "title": "PTT to subsidise natural gas prices to the tune of B4bn", "body": "PTT Plc, the national oil and gas conglomerate, plans to allocate 4 billion baht to subsidise natural gas prices between January and April 2027, supporting government efforts to keep electricity bills affordable amid volatility in global energy markets.", "link": "https://www.bangkokpost.com/business/general/3378425/ptt-to-subsidise-natural-gas-prices-to-the-tune-of-b4bn", "published": "2026-12-24T23:29:00+00:00", "summary_ja": "タイ石油公社（PTT）は、世界的なエネルギー市場の価格変動に対応するため、2027年1月から4月にかけて天然ガス価格の補助金として40億バーツを拠出すると発表した。政府の電気料金負担軽減策を支援する。", "title_ja": "PTT、天然ガス価格へ40億バーツの補助金を計画", "body_ja": "国営石油・ガス総合企業のPTTは、世界的なエネルギー市場の価格変動の中で手頃な電気料金を維持する政府の取り組みを支援するため、2027年1月から4月にかけて天然ガス価格を補助するために40億バーツを割り当てる計画である。", "category": "エネルギー市場", "relevance_score": 5}, {"source": "newsclip: タイ経済・企業", "lang": "ja", "title": "タイ財務省、付加価値税引き上げを見送り　税収好調で中期財政計画を改定", "body": "【タイ】財務省財政政策庁（FPO）は12月24日、好調な税収実績を受け、計画していた付加価値税（VAT）の引き上げを当面見送る方針を示した。2026会計年度（2025年10月～2026年9月）の政府歳入は目標を274億バ [...]", "link": "https://newsclip.be/thai-news/thai-economy/45724", "published": "2026-12-24T03:00:55+00:00", "summary_ja": "タイ財務省財政政策庁は、2026会計年度の好調な税収実績を受け、計画していた付加価値税（VAT）の引き上げを当面見送ると発表した。中期財政計画の改定により、国内マクロ経済や消費動向への影響が緩和される。", "title_ja": "タイ財務省、付加価値税引き上げを見送り　税収好調で中期財政計画を改定", "body_ja": "【タイ】財務省財政政策庁（FPO）は12月24日、好調な税収実績を受け、計画していた付加価値税（VAT）の引き上げを当面見送る方針を示した。2026会計年度（2025年10月～2026年9月）の政府歳入は目標を274億バ [...]", "category": "日タイ貿易/マクロ", "relevance_score": 4}];
+const THIS_TAG = "20261225"; // このHTMLの日付タグ
 
 // ── 日付ナビゲーション（available_dates.jsonを動的取得）──
 let AVAILABLE_DATES = [];
@@ -491,7 +483,7 @@ function renderCalendar() {
 document.addEventListener('DOMContentLoaded', loadAvailableDates);
 const CAT_ICONS  = {"ボイラー/産業設備": "🔧", "バイオマス/再生可能エネルギー": "🌿", "エネルギー市場": "⚡", "日タイ貿易/マクロ": "🤝", "企業/ビジネス動向": "🏭", "その他": "📰"};
 const CAT_COLORS = {"ボイラー/産業設備": "#b45309", "バイオマス/再生可能エネルギー": "#2d7a4f", "エネルギー市場": "#0369a1", "日タイ貿易/マクロ": "#7c3aed", "企業/ビジネス動向": "#be123c", "その他": "#555"};
-const CAT_SUMMARIES = {"日タイ貿易/マクロ": "中銀の金利据え置きと成長率引き上げが新規動向。タイ経済の底堅さを背景に、安定的な金融政策と持続的成長の模索が継続トレンドとして続いている。", "エネルギー市場": "ホルムズ封鎖や台湾有事を想定した調達多様化が新規動向。LNG等の化石燃料確保と技術者不足への対応を進めつつ、再エネ移行への備えが継続トレンド。"};
+const CAT_SUMMARIES = {"エネルギー市場": "新規動向としてタイPTT等の米社との大型LNG長期契約締結や補助金計画が浮上。継続トレンドとして、地政学リスクを背景としたエネルギー調達の多様化や、再生エネ・LNG需要の拡大が活発化している。", "日タイ貿易/マクロ": "新規動向としてタイ財務省によるVAT引き上げ見送りと中期財政計画改定が示された。継続トレンドとして、底堅い税収を背景にした景気配慮型のマクロ経済運営や、日タイ間の貿易・生産体制の再構築が続いている。"};
 const GAS_URL = "https://script.google.com/macros/s/AKfycbz9Nc874Azvh8zqv5BySUGToK01aIkInocGYeqxgyyiJ-fN0YCqIW4h2E9NRkYBQ8bO/exec";
 
 let history = ["top"];
